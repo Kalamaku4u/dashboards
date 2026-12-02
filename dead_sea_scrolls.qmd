@@ -503,7 +503,7 @@ production_timeline <- dead_sea_scrolls |>
 
 p3 <- ggplot(production_timeline, aes(x = era, y = n, fill = testament)) +
   geom_col() +
-  scale_fill_manual(values = c("#1E3A8A", "#D95F02", "#0F766E")) +
+  scale_fill_manual(values = c("#1E3A8A", "#C2B280", "#0F766E")) +
   labs(
     title = "Manuscript Production vs. Paleographic Era",
     x = "Historical Period",
