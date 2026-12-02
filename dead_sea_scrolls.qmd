@@ -539,6 +539,10 @@ p4 <- ggplot(degradation_summary, aes(x = material_clean, y = pct_unidentified))
 
 # Background Info
 
+- The name of the data set is "Dead Sea Scrolls Manuscripts" and comes from TidyTuesday on GitHub.
+
+- The data set catalogs 809 manuscripts from the Israel Antiquities Authority's official Leon Levy Dead Sea Scrolls Digital Library, covering all 11 Qumran caves plus Masada, Wadi Murabba'at, and Nahal Hever. Each manuscript is classified by its biblical content, canonical status, language, material, paleographic period, and discovery site.
+
 - The Dead Sea Scrolls are a collection of roughly 900–1,000 ancient Jewish manuscripts (dated 3rd century BCE to 1st century CE) written in various languages on a multitude of materials.
 
 - Most scholars attribute the library to the Essenes, an ascetic Jewish sect that hid the texts in the caves around 68 CE to protect them from advancing Roman legions during the First Jewish–Roman War.
