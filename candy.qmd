@@ -46,7 +46,6 @@ top5_side_by_side <- bind_cols(top5_chocolate, top5_fruity)
 
 ```
 
-
 # Data Plots
 
 ## Row 1
@@ -114,6 +113,7 @@ ggplot(candy_summary, aes(x = type, y = avg_winpercent / 100, fill = type)) +
 This dataset describes individual candies and comes from the 'candy' package. This table showcases the top 5 fruity and chocolate candies that were ranked the "best".
 
 ## Row 1
+
 ```{r, echo=FALSE, warning=FALSE, message=FALSE}
 
 knitr::kable(top5_side_by_side)

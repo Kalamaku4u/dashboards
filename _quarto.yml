@@ -12,6 +12,8 @@ website:
         text: Candy 
       - href: penguins.qmd
         text: Penguins
+      - href: dead_sea_scrolls.qmd
+        text: CS201 Final
       - href: https://kalamaku4u.github.io/
         text: Return
       
