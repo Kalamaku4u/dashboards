@@ -375,7 +375,7 @@ p1a_qumran <- ggplot(site_biblical_qumran, aes(x = cave_clean, y = pct, fill = t
   ) +
   theme_minimal()
 
-ggplotly(p1a_qumran)
+
 ```
 
 ```{r}
