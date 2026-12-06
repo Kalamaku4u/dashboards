@@ -362,7 +362,7 @@ site_biblical_qumran <- dead_sea_scrolls |>
   count(cave_clean, testament) |>
   group_by(cave_clean) |>
   mutate(pct = n / sum(n))
-
+    
 p1a_qumran <- ggplot(site_biblical_qumran, aes(x = cave_clean, y = pct, fill = testament)) +
   geom_col() +
   scale_y_continuous(labels = percent) +
@@ -375,6 +375,7 @@ p1a_qumran <- ggplot(site_biblical_qumran, aes(x = cave_clean, y = pct, fill = t
   ) +
   theme_minimal()
 
+ggplotly(p1a_qumran)
 ```
 
 ```{r}
@@ -543,11 +544,13 @@ p4 <- ggplot(degradation_summary, aes(x = material_clean, y = pct_unidentified))
 
 - The data set catalogs 809 manuscripts from the Israel Antiquities Authority's official Leon Levy Dead Sea Scrolls Digital Library, covering all 11 Qumran caves plus Masada, Wadi Murabba'at, and Nahal Hever. Each manuscript is classified by its biblical content, canonical status, language, material, paleographic period, and discovery site.
 
-- The Dead Sea Scrolls are a collection of roughly 900–1,000 ancient Jewish manuscripts (dated 3rd century BCE to 1st century CE) written in various languages on a multitude of materials.
+  Research Questions:
 
-- Most scholars attribute the library to the Essenes, an ascetic Jewish sect that hid the texts in the caves around 68 CE to protect them from advancing Roman legions during the First Jewish–Roman War.
+- Did biblical content have a role in the material or discovery site?
 
-- Before 1947, the oldest complete Hebrew Bible manuscripts dated to the 10th–11th centuries CE; the scrolls pushed surviving textual evidence back by more than 1,000 years.
+- Are there trends or patterns indicating a relationship between manuscript language and content category?
+
+- When did the manuscript production peak, and/or which materials degraded the most?
 
 # Cave findings
 
@@ -588,3 +591,17 @@ ggplotly(p4)
 ```{r, echo=FALSE, warning=FALSE, message=FALSE}
 ggplotly(p2)
 ```
+
+## Findings
+
+- Did biblical content have a role in the material or discovery site?
+
+A larger percent of manuscript findings from the Qumran caves and the Masada cave were of the Old Testament than from the Nahal Hever or Wadi Murabba'at caves. This correlates to the different time periods and how during the First Jewish-Roman War, the community in Qumran believed the Romans would try to raze their culture. Additionally, there seems to be no correlation between material and biblical content.
+
+- Are there trends or patterns indicating a relationship between manuscript language and content category?
+
+There is a noticeable hot bed on the heat map of Hebrew writings across content category relative to Aramaic, Greek, and Nabataean. This could mean that the majority of the community in Qumran knew Hebrew. Additionally, a higher percentage of the biblical writings were written in Greek. There is an outlier of the "Other Non-Biblical" category in which 100% of the Nabataean documents originated from.
+
+- When did the manuscript production peak, and/or which materials degraded the most?
+
+The most manuscripts were produced between 30 BCE and 70 CE, this overlaps with the time period of the First Jewish-Roman War from 66 - 73 CE. The material that degraded the most were stone manuscripts, 100% of which were unidentifiable, the material that survived the longest was parchment. There is an outlier manuscript made of copper that makes up 0% of its material as being unidentifiable. This copper manuscript was the only one of its kind and was a map that marked treasure rooms throughout the Qumran caves.
