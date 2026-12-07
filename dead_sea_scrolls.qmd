@@ -373,8 +373,6 @@ p1a_qumran <- ggplot(site_biblical_qumran, aes(x = cave_clean, y = pct, fill = t
     fill = "Content"
   ) +
   theme_minimal()
-
-
 ```
 
 ```{r}
