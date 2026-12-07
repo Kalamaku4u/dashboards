@@ -35,7 +35,6 @@ dead_sea_scrolls <- tuesdata$dead_sea_scrolls
 
 library(httr)
 library(jsonlite)
-library(dplyr)
 library(purrr)
 library(stringr)
 library(tidyr)
