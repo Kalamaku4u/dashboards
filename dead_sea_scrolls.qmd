@@ -592,7 +592,7 @@ ggplotly(p4)
 ggplotly(p2)
 ```
 
-## Findings
+# Findings
 
 - Did biblical content have a role in the material or discovery site?
 
